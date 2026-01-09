@@ -3,6 +3,7 @@
 
 //reactElement(obj) -> HTML(brower understands)
 
+//javascript file
 const parent = React.createElement("div", { id: "parent" }, [
   React.createElement("div", { id: "child1" }, [
     React.createElement("h1", {}, "Iam from h1 tag"), //if we have multiple children[siblings] then we have to put them in an array
